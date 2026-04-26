@@ -37,20 +37,19 @@ export default function Home() {
       </header>
 
      {/* HERO */}
-<section className="relative flex min-h-screen flex-col items-center justify-center px-6 pt-24 text-center overflow-hidden">
-
+<section className="relative flex min-h-screen flex-col items-center justify-center px-6 pt-24 text-center overflow-hidden bg-black">
   {/* BACKGROUND GLOW LAYERS (NEW) */}
   <motion.div
-    animate={{ x: [0, 40, 0], y: [0, 30, 0] }}
-    transition={{ duration: 10, repeat: Infinity, ease: "easeInOut" }}
-    className="absolute h-[500px] w-[500px] bg-cyan-500/10 blur-[150px] rounded-full"
-  />
+  animate={{ x: [0, 40, 0], y: [0, 30, 0] }}
+  transition={{ duration: 10, repeat: Infinity, ease: "easeInOut" }}
+  className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 h-[500px] w-[500px] bg-cyan-500/10 blur-[150px] rounded-full pointer-events-none"
+/>
 
   <motion.div
-    animate={{ x: [0, -40, 0], y: [0, -30, 0] }}
-    transition={{ duration: 12, repeat: Infinity, ease: "easeInOut" }}
-    className="absolute h-[400px] w-[400px] bg-purple-500/10 blur-[150px] rounded-full"
-  />
+  animate={{ x: [0, -40, 0], y: [0, -30, 0] }}
+  transition={{ duration: 12, repeat: Infinity, ease: "easeInOut" }}
+  className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 h-[400px] w-[400px] bg-purple-500/10 blur-[150px] rounded-full pointer-events-none"
+/>
 
   <div className="relative z-10 max-w-4xl">
 
